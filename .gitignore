@@ -1,0 +1,47 @@
+# ── Gradle ──
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# ── IDE ──
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# ── Android ──
+local.properties
+*.keystore
+*.jks
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# ── Generated / Build outputs ──
+captures/
+.externalNativeBuild/
+.cxx/
+obj/
+.navigation/
+
+# ── ProGuard / R8 ──
+app/proguard/
+app/*_proguard_logs/
+
+# ── NDK ──
+*.so
+
+# ── Secrets ──
+*.env
+*.env.*
+google-services.json
+GoogleService-Info.plist
+**/secrets.properties
+
+# ── OS / Misc ──
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
